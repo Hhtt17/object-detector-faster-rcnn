@@ -1,0 +1,12 @@
+# macOS and editor files
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+
+# Generated model and evaluation outputs
+dataset/trainedDetector.mat
+dataset/net.mat
+dataset/result.mat
+dataset/confusion_matrix*.png
+*.asv
